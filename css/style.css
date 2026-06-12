@@ -1,0 +1,7 @@
+.container-cards{
+    min-height: 100dvh;
+}
+.card-text{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
